@@ -12,7 +12,7 @@ Source0:	https://github.com/open-eid/DigiDoc4-Client/releases/download/v%{versio
 BuildRequires:	cmake
 BuildRequires:  qmake5
 BuildRequires:	libdigidocpp-devel
-BuildRequires:	openldap-devel
+BuildRequires:	pkgconfig(ldap)
 BuildRequires:  pkgconfig(openssl)
 BuildRequires:  cmake(Qt5LinguistTools)
 BuildRequires:  pkgconfig(Qt5Svg)
