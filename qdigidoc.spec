@@ -23,6 +23,7 @@ BuildRequires:	cmake(Qt6Network)
 BuildRequires:	cmake(Qt6PrintSupport)
 BuildRequires:	cmake(Qt6SvgWidgets)
 BuildRequires:	cmake(Qt6LinguistTools)
+BuildRequires:	gettext
 BuildRequires:	pkgconfig(libpcsclite) >= 1.7
 
 Requires:       hicolor-icon-theme
@@ -56,9 +57,6 @@ nautilus file manager.
 %make_install -C build
 
 %find_lang nautilus-qdigidoc
-
-%clean
-rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(-,root,root,-)
