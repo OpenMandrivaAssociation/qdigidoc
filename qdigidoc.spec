@@ -10,17 +10,17 @@ Source0:	https://github.com/open-eid/DigiDoc4-Client/releases/download/v%{versio
 # dropped (no longer applies): Patch0:   qdigidoc-4.10.0-fix-build-with-qt-5.15-include-QPainterPath.patch
 
 BuildRequires:	cmake
-BuildRequires:  qmake5
+BuildRequires:	make
 BuildRequires:	libdigidocpp-devel
 BuildRequires:	pkgconfig(ldap)
-BuildRequires:  pkgconfig(openssl)
-BuildRequires:  cmake(Qt5LinguistTools)
-BuildRequires:  pkgconfig(Qt5Svg)
-BuildRequires:  pkgconfig(Qt5Core)
-BuildRequires:  pkgconfig(Qt5Designer)
-BuildRequires:  pkgconfig(Qt5Network)
-BuildRequires:  pkgconfig(Qt5PrintSupport)
-BuildRequires:  pkgconfig(libpcsclite) >= 1.7
+BuildRequires:	pkgconfig(openssl)
+BuildRequires:	cmake(Qt6Core)
+BuildRequires:	cmake(Qt6Widgets)
+BuildRequires:	cmake(Qt6Network)
+BuildRequires:	cmake(Qt6PrintSupport)
+BuildRequires:	cmake(Qt6SvgWidgets)
+BuildRequires:	cmake(Qt6LinguistTools)
+BuildRequires:	pkgconfig(libpcsclite) >= 1.7
 
 Requires:       hicolor-icon-theme
 Requires:	opensc
