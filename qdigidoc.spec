@@ -14,6 +14,9 @@ BuildRequires:	make
 BuildRequires:	libdigidocpp-devel
 BuildRequires:	pkgconfig(ldap)
 BuildRequires:	pkgconfig(openssl)
+BuildRequires:	pkgconfig(zlib)
+BuildRequires:	pkgconfig(libxml-2.0)
+BuildRequires:	cmake(flatbuffers)
 BuildRequires:	cmake(Qt6Core)
 BuildRequires:	cmake(Qt6Widgets)
 BuildRequires:	cmake(Qt6Network)
@@ -43,8 +46,6 @@ nautilus file manager.
 
 %prep
 %setup -q -n qdigidoc4-4.10.0
-%autopatch -p1
-
 
 %build
 %cmake
