@@ -7,6 +7,8 @@ Group:		Office
 License:	LGPLv2+
 URL:		https://github.com/open-eid/DigiDoc4-Client
 Source0:	https://github.com/open-eid/DigiDoc4-Client/releases/download/v%{version}/qdigidoc4-%{version}.tar.gz
+Source1:	eu-lotl.xml
+Source2:	EE.xml
 # dropped (no longer applies): qdigidoc-4.10.0-fix-build-with-qt-5.15-include-QPainterPath.patch
 Patch0:		qdigidoc-4.10.0-openssl4.patch
 
@@ -48,6 +50,9 @@ nautilus file manager.
 
 %prep
 %autosetup -p1 -n qdigidoc4-4.10.0
+# The trust lists are fetched at build time, and the builders have no network.
+cp -a %{SOURCE1} client/eu-lotl.xml
+cp -a %{SOURCE2} client/EE.xml
 
 %build
 %cmake
