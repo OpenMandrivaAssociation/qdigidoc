@@ -75,6 +75,8 @@ cp -a %{SOURCE2} client/EE.xml
 %{_datadir}/applications/*.desktop
 %{_datadir}/mime/packages/*.xml
 %{_datadir}/icons/hicolor/*/*/*.png
+%{_datadir}/icons/Yaru/*/mimetypes/*.png
+%{_datadir}/metainfo/ee.ria.qdigidoc4.metainfo.xml
 %{_datadir}/kservices5/qdigidoc-signer.desktop
 
 %files nautilus -f nautilus-qdigidoc.lang
