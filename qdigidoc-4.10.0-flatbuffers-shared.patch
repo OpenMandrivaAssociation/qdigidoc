@@ -1,0 +1,12 @@
+--- a/client/libcdoc/cdoc/CMakeLists.txt
++++ b/client/libcdoc/cdoc/CMakeLists.txt
+@@ -87,8 +87,7 @@
+     LibXml2::LibXml2
+     ZLIB::ZLIB
+     $<$<BOOL:BUILD_SHARED_LIBS>:cdoc_ver>
+-    $<TARGET_NAME_IF_EXISTS:flatbuffers::flatbuffers>
+-    #$<TARGET_NAME_IF_EXISTS:flatbuffers::flatbuffers_shared>
++    $<TARGET_NAME_IF_EXISTS:flatbuffers::flatbuffers_shared>
+ )
+ 
+ if(BUILD_TOOLS)

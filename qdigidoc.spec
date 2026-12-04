@@ -13,6 +13,8 @@ Source2:	EE.xml
 Patch0:		qdigidoc-4.10.0-openssl4.patch
 # OpenSSL 4 hides the ASN1_STRING data and length fields.
 Patch1:		qdigidoc-4.10.0-asn1-string.patch
+# The static flatbuffers archive is packaged separately from the shared library.
+Patch2:		qdigidoc-4.10.0-flatbuffers-shared.patch
 
 BuildRequires:	cmake
 BuildRequires:	make
