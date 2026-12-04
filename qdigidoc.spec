@@ -11,6 +11,8 @@ Source1:	eu-lotl.xml
 Source2:	EE.xml
 # dropped (no longer applies): qdigidoc-4.10.0-fix-build-with-qt-5.15-include-QPainterPath.patch
 Patch0:		qdigidoc-4.10.0-openssl4.patch
+# OpenSSL 4 hides the ASN1_STRING data and length fields.
+Patch1:		qdigidoc-4.10.0-asn1-string.patch
 
 BuildRequires:	cmake
 BuildRequires:	make
